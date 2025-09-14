@@ -1,0 +1,22 @@
+div{
+    border: 2px solid black;
+    width: 300px;
+    height: 100px;
+    margin-bottom: 30px;
+    margin-left: 50%;
+}
+h1{
+    margin-left: 50%;
+}
+.a1{
+    overflow: visible;
+}
+.a2{
+    overflow: hidden;
+}
+.a3{
+    overflow: scroll;
+}
+.a4{
+    overflow: auto;
+}

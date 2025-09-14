@@ -1,0 +1,9 @@
+div{
+    width: 200px;
+    height: 200px;
+    box-sizing: border-box;
+    padding-top: 30px;
+    border: 1px solid red;
+    box-shadow: 2px -2px 0px 0px blue, 4px -4px 0px 0px white, 6px -6px 0px 0px green, 8px -8px 0px 0px white, 10px -10px 0px 0px brown;
+    margin: 50px;
+}

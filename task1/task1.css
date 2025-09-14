@@ -1,0 +1,24 @@
+div{
+    background-color: rgb(32, 32, 146);
+    margin: 10px;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    width: 150px;
+    height: 150px;
+    box-sizing: border-box;
+    padding-top: 60px;
+    margin-left: 50%;
+}
+.a1{
+    opacity: 1;
+}
+.a2{
+    opacity: 0.75;
+}
+.a3{
+    opacity: 0.5;
+}
+.a4{
+    opacity: 0.25;
+}

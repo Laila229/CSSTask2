@@ -1,0 +1,54 @@
+.a1{
+    background-color: black;
+    color: white;
+    text-align: center;
+    height: 40px;
+    box-sizing: border-box;
+    padding-top: 10px;
+}
+.a2{
+    background-color: #000000bd;
+    color: white;
+    text-align: center;
+    height: 20px;
+}
+span{
+    padding-left: 10px;
+}
+.perant{
+   background-color: #958f8f29;
+}
+.a3{
+    width: 24%;
+    display: inline-block;
+    margin: 20px 20px 20px 20px;
+    box-shadow: 3px 3px 6px 1px #0000003d, 3px 3px 6px 1px #0000003d;
+    padding: 10px 10px 0px 10px;
+    text-align: center;
+    position: relative;
+    left: 80px;
+}
+.a3 .aa{
+    background-color: rgb(172, 168, 168);
+    color: rgb(97, 95, 95);
+    height: 200px;
+    box-sizing: border-box;
+    padding-top: 30%;
+    text-align: center;
+
+
+}
+.p2{
+    color: green;
+}
+.a5{
+    background-color: black;
+    color: white;
+    text-align: center;
+    height: 30px;
+    box-sizing: border-box;
+    padding: 5px;
+}
+img{
+    width: 100%;
+}
